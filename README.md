@@ -1,5 +1,4 @@
 # Daedalus-Station
-# Daedalus Station
 
 ### Independent Space Settlement Engineering Project
 
